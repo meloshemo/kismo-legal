@@ -17,7 +17,7 @@
 </head>
 <body><main>
 <h1>Kismo</h1>
-<p class="muted">Privacy Policy · Gizlilik Politikası — last updated 29 October 2026</p>
+<p class="muted">Privacy Policy · Gizlilik Politikası — last updated 24 December 2026</p>
 <nav><a href="#en">English</a> · <a href="#tr">Türkçe</a></nav>
 
 <section id="en">
@@ -27,17 +27,24 @@
 <h2>What we collect</h2>
 <h3>You give us</h3>
 <ul>
-  <li><b>Account:</b> your email address, used only to send your one-time sign-in code.</li>
-  <li><b>Profile:</b> first name, date of birth (only your age is shown), gender and who you want to meet, photos, bio, answers to prompts, interests, values, languages, what you're looking for, and optionally job, school, height, music taste and a LinkedIn link.</li>
-  <li><b>Messages and dates:</b> chat messages, date plans you propose or accept, and private ratings you give after a date.</li>
+  <li><b>Account:</b> your email address, used to sign you in: with a one-time code, with a password if you set one (we only hold a scrambled form of it), or with Google. If you use Google, it passes us your email address, name and picture link; we use only the email address.</li>
+  <li><b>Profile:</b> first name, date of birth (only your age is shown), gender and who you want to meet, photos, bio, answers to prompts, interests, values, languages, what you're looking for, and optionally job, school, height, everyday details you choose to share (children, pets, drinking, smoking, exercise, sleep, love language, star sign), music taste and a LinkedIn link.</li>
+  <li><b>Messages and dates:</b> chat messages and the hearts you leave on them, date plans you propose or accept, and private ratings you give after a date.</li>
+  <li><b>Automatic verification (optional, with your consent):</b> if you turn it on, your selfie is compared with your profile photos <i>on your phone</i> by measuring facial proportions. Only the result (pose yes/no and a 0–100 score) is sent to us; the face measurements are never stored or uploaded. A share of automatic approvals is double-checked by a person.</li>
   <li><b>Verification selfie:</b> if you choose to get verified, a selfie in a requested pose. It is stored privately, seen only by our review team, and never shown to other users.</li>
-  <li><b>Safety:</b> reports and blocks you make.</li>
+  <li><b>Safety:</b> reports you make (with what you tell us in them), people you block, and what you write to us in "Report a problem".</li>
+  <li><b>Hiding from someone you know:</b> if you enter a person's email address so you won't be shown to each other, we do not keep the address. We keep a scrambled fingerprint (hash) of it and a shortened label such as "ay…@gmail.com", so you can recognise it. It is used for nothing else, and the person is never told.</li>
+  <li><b>Purchases and invitations:</b> if you buy a plan, Google Play tells us which one and until when; we never see your card. If you join through a friend's invitation, we remember who invited whom so both get their reward.</li>
+  <li><b>Optional extras:</b> a four-letter personality type if you choose one, and the activities you say you're up for in "Together" (for example "tonight" or "weekend camp"). Activities expire on their own after a short time.</li>
+  <li><b>Read receipts:</b> when you last opened each conversation, so the other person can see "Seen". You can turn this off in Visibility; then nobody sees it from you and you don't see it from others.</li>
+  <li><b>Usage statistics:</b> simple in-app events (for example "finished sign-up step", "sent a like", "opened plans"), the app version and technical notes about errors, so we can see where the app needs work. They contain no message text, photos or locations, are stored on our own servers only, are never sold or shared with advertisers, and are deleted with your account.</li>
 </ul>
 <h3>Collected automatically</h3>
 <ul>
   <li><b>Approximate location:</b> with your permission we read your location once to set your city. We store your city and a coarse area cell (about 1 km wide), never your exact coordinates. You can always pick a city by hand instead.</li>
   <li><b>Activity in the app:</b> likes, passes, matches and filter settings, used to run matching.</li>
-  <li><b>Push token:</b> if you allow notifications, a device token so we can tell you about matches and messages.</li>
+  <li><b>When you were last here:</b> rounded to a few hours, so people who are active are shown first and others can see "Active today" on your profile, never the time. You can switch that label off in Visibility.</li>
+  <li><b>Push token:</b> if you allow notifications, a device token so we can tell you about matches and messages, and remind you at most once a day of a chat that is waiting or of new people. You choose which ones you get in Settings.</li>
 </ul>
 
 <h2>How we use it</h2>
@@ -61,10 +68,14 @@
   <li><b>Supabase</b> — database, file storage and sign-in.</li>
   <li><b>Google Firebase Cloud Messaging / Expo</b> — push notifications.</li>
   <li><b>OpenStreetMap Nominatim</b> — when you search for a city, the text you type is sent to look it up.</li>
+  <li><b>Google Play</b> — purchases and subscriptions.</li>
+  <li><b>Google Cloud Vision</b> — profile photos you upload may be checked automatically for nudity.</li>
+  <li><b>GIPHY</b> — when you search for a GIF, the words you type are sent to GIPHY, and GIFs load from its servers.</li>
+  <li><b>Spotify</b> — only if you choose to connect it, to read your music taste.</li>
 </ul>
 
 <h2>Retention and deletion</h2>
-<p>Your data is kept while your account exists. You can delete your account at any time in Settings → Delete account; your profile, photos, matches and messages are deleted immediately. You can also download a copy of your data from Settings → Download my data.</p>
+<p>Your data is kept while your account exists. You can delete your account at any time in Settings → Delete account; your profile, photos, matches and messages are deleted immediately. Without the app, follow the steps on <a href="https://meloshemo.github.io/kismo-legal/delete-account/">this page</a>. When you unmatch someone, the conversation disappears for both of you at once and is erased for good after six months. You can also download a copy of your data from Settings → Visibility → Download my data. If an account is banned for breaking our rules, we keep a scrambled fingerprint (hash) of its email address after deletion, only to stop that person from returning.</p>
 
 <h2>Your rights</h2>
 <p>You can access, correct, export or delete your data from the app, or email us. Depending on where you live (for example under the GDPR or Turkey's KVKK) you may have further rights, including objecting to processing and complaining to a data protection authority.</p>
@@ -83,17 +94,24 @@
 <h2>Hangi verileri topluyoruz</h2>
 <h3>Senin verdiklerin</h3>
 <ul>
-  <li><b>Hesap:</b> e-posta adresin; yalnızca tek kullanımlık giriş kodunu göndermek için kullanılır.</li>
-  <li><b>Profil:</b> adın, doğum tarihin (yalnızca yaşın gösterilir), cinsiyetin ve kimlerle tanışmak istediğin, fotoğraflar, biyografi, soru cevapları, ilgi alanları, değerler, diller, ne aradığın; isteğe bağlı olarak meslek, okul, boy, müzik zevki ve LinkedIn bağlantısı.</li>
-  <li><b>Mesajlar ve buluşmalar:</b> sohbet mesajları, önerdiğin ya da kabul ettiğin buluşma planları ve buluşma sonrası verdiğin gizli değerlendirmeler.</li>
+  <li><b>Hesap:</b> e-posta adresin; giriş yapabilmen için kullanılır: tek kullanımlık kodla, belirlediysen şifreyle (yalnızca geri okunamayan bir özetini tutarız) ya da Google ile. Google ile girersen e-posta adresini, adını ve resim bağlantını bize iletir; yalnızca e-posta adresini kullanırız.</li>
+  <li><b>Profil:</b> adın, doğum tarihin (yalnızca yaşın gösterilir), cinsiyetin ve kimlerle tanışmak istediğin, fotoğraflar, biyografi, soru cevapları, ilgi alanları, değerler, diller, ne aradığın; isteğe bağlı olarak meslek, okul, boy, paylaşmayı seçtiğin günlük bilgiler (çocuk, evcil hayvan, alkol, sigara, spor, uyku, sevgi dili, burç), müzik zevki ve LinkedIn bağlantısı.</li>
+  <li><b>Mesajlar ve buluşmalar:</b> sohbet mesajları ve mesajlara bıraktığın kalpler, önerdiğin ya da kabul ettiğin buluşma planları ve buluşma sonrası verdiğin gizli değerlendirmeler.</li>
   <li><b>Doğrulama selfiesi:</b> doğrulanmayı seçersen, istenen pozda bir selfie. Gizli saklanır, yalnızca inceleme ekibimiz görür, diğer kullanıcılara asla gösterilmez.</li>
-  <li><b>Güvenlik:</b> yaptığın şikâyetler ve engellemeler.</li>
+  <li><b>Güvenlik:</b> yaptığın şikâyetler (içinde anlattıklarınla birlikte), engellediğin kişiler ve "Sorun bildir" bölümünde bize yazdıkların.</li>
+  <li><b>Tanıdığın birinden gizlenme:</b> birbirinize çıkmamak için birinin e-posta adresini yazarsan adresi saklamayız. Yalnızca geri okunamayan bir özetini (hash) ve tanıyabilmen için "ay…@gmail.com" gibi kısaltılmış halini tutarız. Başka hiçbir şey için kullanılmaz, o kişiye haber verilmez.</li>
+  <li><b>Satın alma ve davet:</b> bir plan alırsan Google Play bize hangi planı aldığını ve ne zamana kadar geçerli olduğunu bildirir; kartını asla görmeyiz. Bir arkadaşının davetiyle katılırsan, ikinizin de ödülünü alabilmesi için kimin kimi davet ettiğini tutarız.</li>
 </ul>
 <h3>Otomatik toplananlar</h3>
 <ul>
   <li><b>Yaklaşık konum:</b> iznin olursa şehrini belirlemek için konumunu bir kez okuruz. Şehrini ve yaklaşık 1 km genişliğinde kaba bir bölgeyi saklarız; tam koordinatlarını asla saklamayız. İstersen şehri elle de seçebilirsin.</li>
   <li><b>Uygulama içi etkinlik:</b> beğeniler, geçmeler, eşleşmeler ve filtre ayarları; eşleştirme için kullanılır.</li>
-  <li><b>Bildirim anahtarı:</b> bildirimlere izin verirsen, eşleşme ve mesajları haber verebilmek için cihaz anahtarı.</li>
+  <li><b>En son ne zaman girdiğin:</b> birkaç saate yuvarlanmış olarak. Aktif kişiler önce gösterilsin diye kullanılır; başkaları profilinde "Bugün aktif" yazısını görebilir, saati asla görmez. Bu yazıyı Görünürlük ayarlarından kapatabilirsin.</li>
+  <li><b>Bildirim anahtarı:</b> bildirimlere izin verirsen, eşleşme ve mesajları haber verebilmek, cevap bekleyen bir sohbeti ya da yeni gelenleri günde en fazla bir kez hatırlatabilmek için cihaz anahtarı. Hangi bildirimlerin geleceğini Ayarlar'dan seçersin.</li>
+  <li><b>Otomatik doğrulama (isteğe bağlı, açık rızanla):</b> açarsan selfie'n profil fotoğraflarınla yüz oranları ölçülerek <i>telefonunda</i> karşılaştırılır. Bize yalnızca sonuç (poz evet/hayır ve 0–100 arası puan) gönderilir; yüz ölçümleri hiçbir zaman saklanmaz veya yüklenmez. Otomatik onayların bir kısmı bir kişi tarafından tekrar kontrol edilir.</li>
+  <li><b>İsteğe bağlı bilgiler:</b> seçersen dört harfli kişilik tipin ve "Birlikte" bölümünde yapmak istediğini söylediğin etkinlikler (örneğin "bu gece" veya "hafta sonu kampı"). Etkinlikler kısa bir süre sonra kendiliğinden kalkar.</li>
+  <li><b>Okundu bilgisi:</b> her sohbeti en son ne zaman açtığın; karşı tarafın "Görüldü" görebilmesi için. Görünürlük ayarlarından kapatabilirsin; kapalıyken kimse bunu senden görmez, sen de başkalarınınkini görmezsin.</li>
+  <li><b>Kullanım istatistikleri:</b> uygulamanın nerede geliştirilmesi gerektiğini görmek için basit olaylar (ör. "kurulum adımını bitirdi", "beğeni gönderdi", "planlara baktı"), uygulama sürümü ve hatalarla ilgili teknik notlar. Mesaj metni, fotoğraf veya konum içermez; yalnızca kendi sunucularımızda tutulur, satılmaz, reklamcılarla paylaşılmaz ve hesabınla birlikte silinir.</li>
 </ul>
 
 <h2>Nasıl kullanıyoruz</h2>
@@ -117,10 +135,14 @@
   <li><b>Supabase</b> — veritabanı, dosya depolama ve giriş.</li>
   <li><b>Google Firebase Cloud Messaging / Expo</b> — anlık bildirimler.</li>
   <li><b>OpenStreetMap Nominatim</b> — şehir aradığında yazdığın metin, şehri bulmak için gönderilir.</li>
+  <li><b>Google Play</b> — satın almalar ve abonelikler.</li>
+  <li><b>Google Cloud Vision</b> — yüklediğin profil fotoğrafları çıplaklığa karşı otomatik olarak denetlenebilir.</li>
+  <li><b>GIPHY</b> — GIF ararken yazdığın kelimeler GIPHY'ye gönderilir, GIF'ler onun sunucularından yüklenir.</li>
+  <li><b>Spotify</b> — yalnızca bağlamayı seçersen, müzik zevkini okumak için.</li>
 </ul>
 
 <h2>Saklama ve silme</h2>
-<p>Verilerin hesabın olduğu sürece saklanır. Hesabını istediğin an Ayarlar → Hesabı sil ile silebilirsin; profilin, fotoğrafların, eşleşmelerin ve mesajların hemen silinir. Ayarlar → Verilerimi indir ile verilerinin bir kopyasını alabilirsin.</p>
+<p>Verilerin hesabın olduğu sürece saklanır. Hesabını istediğin an Ayarlar → Hesabı sil ile silebilirsin; profilin, fotoğrafların, eşleşmelerin ve mesajların hemen silinir. Uygulama elinde değilse <a href="https://meloshemo.github.io/kismo-legal/delete-account/#tr">bu sayfadaki</a> adımları izle. Birinin eşleşmesini kaldırdığında sohbet ikiniz için de hemen kaybolur ve altı ay sonra kalıcı olarak silinir. Ayarlar → Görünürlük → Verilerimi indir ile verilerinin bir kopyasını alabilirsin. Kurallarımızı çiğnediği için yasaklanan bir hesabın e-posta adresinin yalnızca geri okunamayan bir özetini (hash), o kişinin geri dönmesini engellemek için silindikten sonra da saklarız.</p>
 
 <h2>Hakların</h2>
 <p>Verilerine uygulama içinden erişebilir, düzeltebilir, dışa aktarabilir ya da silebilirsin; bize e-posta da gönderebilirsin. Yaşadığın yere göre (örneğin KVKK ya da GDPR kapsamında) işlemeye itiraz etme ve veri koruma otoritesine şikâyette bulunma gibi ek hakların olabilir.</p>
